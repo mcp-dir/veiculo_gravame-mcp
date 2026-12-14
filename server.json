@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/veiculo_gravame-mcp",
+  "title": "Gravame do Veículo",
+  "description": "Checks whether a vehicle has a lien (active financing or fiduciary sale) from the plate or chassis, ",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/veiculo_gravame-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_veiculo_gravame"
+    }
+  ]
+}
